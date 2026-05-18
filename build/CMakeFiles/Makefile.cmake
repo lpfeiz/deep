@@ -58,4 +58,5 @@ set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/WorldModelInterface.dir/DependInfo.cmake"
   "CMakeFiles/WorldModelTest.dir/DependInfo.cmake"
   "CMakeFiles/ZeroCopyTest.dir/DependInfo.cmake"
+  "CMakeFiles/EndToEndInferenceTest.dir/DependInfo.cmake"
   )

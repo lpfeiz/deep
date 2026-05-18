@@ -15,6 +15,7 @@ FetchContent_MakeAvailable(glm)
 add_library(WorldModelInterface
     WorldModelInterface.cpp
     ZeroCopy.cpp
+    EndToEndInference.cpp
 )
 
 target_include_directories(WorldModelInterface
@@ -23,6 +24,7 @@ target_include_directories(WorldModelInterface
 
 target_link_libraries(WorldModelInterface
     PUBLIC glm::glm
+    PUBLIC pthread
 )
 
 add_executable(WorldModelTest
@@ -38,5 +40,13 @@ add_executable(ZeroCopyTest
 )
 
 target_link_libraries(ZeroCopyTest
+    PRIVATE WorldModelInterface
+)
+
+add_executable(EndToEndInferenceTest
+    end_to_end_inference_test.cpp
+)
+
+target_link_libraries(EndToEndInferenceTest
     PRIVATE WorldModelInterface
 )

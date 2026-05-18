@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/WorldModelInterface.dir/EndToEndInference.cpp.o"
+  "CMakeFiles/WorldModelInterface.dir/EndToEndInference.cpp.o.d"
   "CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o"
   "CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o.d"
   "CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o"

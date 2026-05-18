@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/ZeroCopyTest.dir/zero_copy_test.cpp.o -o ZeroCopyTest  libWorldModelInterface.a 
+/usr/bin/c++ CMakeFiles/ZeroCopyTest.dir/zero_copy_test.cpp.o -o ZeroCopyTest  libWorldModelInterface.a -lpthread 

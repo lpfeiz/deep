@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/WorldModelTest.dir/test.cpp.o -o WorldModelTest  libWorldModelInterface.a 
+/usr/bin/c++ CMakeFiles/WorldModelTest.dir/test.cpp.o -o WorldModelTest  libWorldModelInterface.a -lpthread 

@@ -155,6 +155,43 @@ ZeroCopyTest/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/build
 .PHONY : ZeroCopyTest/fast
 
+#=============================================================================
+# Target rules for targets named EndToEndInferenceTest
+
+# Build rule for target.
+EndToEndInferenceTest: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 EndToEndInferenceTest
+.PHONY : EndToEndInferenceTest
+
+# fast build rule for target.
+EndToEndInferenceTest/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/EndToEndInferenceTest.dir/build.make CMakeFiles/EndToEndInferenceTest.dir/build
+.PHONY : EndToEndInferenceTest/fast
+
+EndToEndInference.o: EndToEndInference.cpp.o
+.PHONY : EndToEndInference.o
+
+# target to build an object file
+EndToEndInference.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/EndToEndInference.cpp.o
+.PHONY : EndToEndInference.cpp.o
+
+EndToEndInference.i: EndToEndInference.cpp.i
+.PHONY : EndToEndInference.i
+
+# target to preprocess a source file
+EndToEndInference.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/EndToEndInference.cpp.i
+.PHONY : EndToEndInference.cpp.i
+
+EndToEndInference.s: EndToEndInference.cpp.s
+.PHONY : EndToEndInference.s
+
+# target to generate assembly for a file
+EndToEndInference.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/EndToEndInference.cpp.s
+.PHONY : EndToEndInference.cpp.s
+
 WorldModelInterface.o: WorldModelInterface.cpp.o
 .PHONY : WorldModelInterface.o
 
@@ -202,6 +239,30 @@ ZeroCopy.s: ZeroCopy.cpp.s
 ZeroCopy.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.s
 .PHONY : ZeroCopy.cpp.s
+
+end_to_end_inference_test.o: end_to_end_inference_test.cpp.o
+.PHONY : end_to_end_inference_test.o
+
+# target to build an object file
+end_to_end_inference_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/EndToEndInferenceTest.dir/build.make CMakeFiles/EndToEndInferenceTest.dir/end_to_end_inference_test.cpp.o
+.PHONY : end_to_end_inference_test.cpp.o
+
+end_to_end_inference_test.i: end_to_end_inference_test.cpp.i
+.PHONY : end_to_end_inference_test.i
+
+# target to preprocess a source file
+end_to_end_inference_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/EndToEndInferenceTest.dir/build.make CMakeFiles/EndToEndInferenceTest.dir/end_to_end_inference_test.cpp.i
+.PHONY : end_to_end_inference_test.cpp.i
+
+end_to_end_inference_test.s: end_to_end_inference_test.cpp.s
+.PHONY : end_to_end_inference_test.s
+
+# target to generate assembly for a file
+end_to_end_inference_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/EndToEndInferenceTest.dir/build.make CMakeFiles/EndToEndInferenceTest.dir/end_to_end_inference_test.cpp.s
+.PHONY : end_to_end_inference_test.cpp.s
 
 test.o: test.cpp.o
 .PHONY : test.o
@@ -259,15 +320,22 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... EndToEndInferenceTest"
 	@echo "... WorldModelInterface"
 	@echo "... WorldModelTest"
 	@echo "... ZeroCopyTest"
+	@echo "... EndToEndInference.o"
+	@echo "... EndToEndInference.i"
+	@echo "... EndToEndInference.s"
 	@echo "... WorldModelInterface.o"
 	@echo "... WorldModelInterface.i"
 	@echo "... WorldModelInterface.s"
 	@echo "... ZeroCopy.o"
 	@echo "... ZeroCopy.i"
 	@echo "... ZeroCopy.s"
+	@echo "... end_to_end_inference_test.o"
+	@echo "... end_to_end_inference_test.i"
+	@echo "... end_to_end_inference_test.s"
 	@echo "... test.o"
 	@echo "... test.i"
 	@echo "... test.s"
