@@ -1,0 +1,2 @@
+/usr/bin/ar qc libWorldModelInterface.a CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o
+/usr/bin/ranlib libWorldModelInterface.a
