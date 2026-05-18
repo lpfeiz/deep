@@ -14,6 +14,7 @@ FetchContent_MakeAvailable(glm)
 
 add_library(WorldModelInterface
     WorldModelInterface.cpp
+    ZeroCopy.cpp
 )
 
 target_include_directories(WorldModelInterface
@@ -29,5 +30,13 @@ add_executable(WorldModelTest
 )
 
 target_link_libraries(WorldModelTest
+    PRIVATE WorldModelInterface
+)
+
+add_executable(ZeroCopyTest
+    zero_copy_test.cpp
+)
+
+target_link_libraries(ZeroCopyTest
     PRIVATE WorldModelInterface
 )

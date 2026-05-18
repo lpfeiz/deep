@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o"
   "CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o.d"
+  "CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o"
+  "CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o.d"
   "libWorldModelInterface.a"
   "libWorldModelInterface.pdb"
 )

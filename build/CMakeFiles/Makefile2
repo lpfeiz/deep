@@ -65,6 +65,7 @@ CMAKE_BINARY_DIR = /workspace/build
 # The main recursive "all" target.
 all: CMakeFiles/WorldModelInterface.dir/all
 all: CMakeFiles/WorldModelTest.dir/all
+all: CMakeFiles/ZeroCopyTest.dir/all
 all: _deps/glm-build/all
 .PHONY : all
 
@@ -75,6 +76,7 @@ preinstall: _deps/glm-build/preinstall
 # The main recursive "clean" target.
 clean: CMakeFiles/WorldModelInterface.dir/clean
 clean: CMakeFiles/WorldModelTest.dir/clean
+clean: CMakeFiles/ZeroCopyTest.dir/clean
 clean: _deps/glm-build/clean
 .PHONY : clean
 
@@ -115,12 +117,12 @@ _deps/glm-build/glm/clean:
 CMakeFiles/WorldModelInterface.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/workspace/build/CMakeFiles --progress-num=1,2 "Built target WorldModelInterface"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/workspace/build/CMakeFiles --progress-num=1,2,3 "Built target WorldModelInterface"
 .PHONY : CMakeFiles/WorldModelInterface.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/WorldModelInterface.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 2
+	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 3
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/WorldModelInterface.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 0
 .PHONY : CMakeFiles/WorldModelInterface.dir/rule
@@ -141,12 +143,12 @@ CMakeFiles/WorldModelInterface.dir/clean:
 CMakeFiles/WorldModelTest.dir/all: CMakeFiles/WorldModelInterface.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelTest.dir/build.make CMakeFiles/WorldModelTest.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelTest.dir/build.make CMakeFiles/WorldModelTest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/workspace/build/CMakeFiles --progress-num=3,4 "Built target WorldModelTest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/workspace/build/CMakeFiles --progress-num=4,5 "Built target WorldModelTest"
 .PHONY : CMakeFiles/WorldModelTest.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/WorldModelTest.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/WorldModelTest.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 0
 .PHONY : CMakeFiles/WorldModelTest.dir/rule
@@ -159,6 +161,32 @@ WorldModelTest: CMakeFiles/WorldModelTest.dir/rule
 CMakeFiles/WorldModelTest.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelTest.dir/build.make CMakeFiles/WorldModelTest.dir/clean
 .PHONY : CMakeFiles/WorldModelTest.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/ZeroCopyTest.dir
+
+# All Build rule for target.
+CMakeFiles/ZeroCopyTest.dir/all: CMakeFiles/WorldModelInterface.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/workspace/build/CMakeFiles --progress-num=6,7 "Built target ZeroCopyTest"
+.PHONY : CMakeFiles/ZeroCopyTest.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/ZeroCopyTest.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/ZeroCopyTest.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /workspace/build/CMakeFiles 0
+.PHONY : CMakeFiles/ZeroCopyTest.dir/rule
+
+# Convenience name for target.
+ZeroCopyTest: CMakeFiles/ZeroCopyTest.dir/rule
+.PHONY : ZeroCopyTest
+
+# clean rule for target.
+CMakeFiles/ZeroCopyTest.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/clean
+.PHONY : CMakeFiles/ZeroCopyTest.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

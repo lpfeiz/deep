@@ -142,6 +142,19 @@ WorldModelTest/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelTest.dir/build.make CMakeFiles/WorldModelTest.dir/build
 .PHONY : WorldModelTest/fast
 
+#=============================================================================
+# Target rules for targets named ZeroCopyTest
+
+# Build rule for target.
+ZeroCopyTest: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ZeroCopyTest
+.PHONY : ZeroCopyTest
+
+# fast build rule for target.
+ZeroCopyTest/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/build
+.PHONY : ZeroCopyTest/fast
+
 WorldModelInterface.o: WorldModelInterface.cpp.o
 .PHONY : WorldModelInterface.o
 
@@ -165,6 +178,30 @@ WorldModelInterface.s: WorldModelInterface.cpp.s
 WorldModelInterface.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.s
 .PHONY : WorldModelInterface.cpp.s
+
+ZeroCopy.o: ZeroCopy.cpp.o
+.PHONY : ZeroCopy.o
+
+# target to build an object file
+ZeroCopy.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o
+.PHONY : ZeroCopy.cpp.o
+
+ZeroCopy.i: ZeroCopy.cpp.i
+.PHONY : ZeroCopy.i
+
+# target to preprocess a source file
+ZeroCopy.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.i
+.PHONY : ZeroCopy.cpp.i
+
+ZeroCopy.s: ZeroCopy.cpp.s
+.PHONY : ZeroCopy.s
+
+# target to generate assembly for a file
+ZeroCopy.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelInterface.dir/build.make CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.s
+.PHONY : ZeroCopy.cpp.s
 
 test.o: test.cpp.o
 .PHONY : test.o
@@ -190,6 +227,30 @@ test.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/WorldModelTest.dir/build.make CMakeFiles/WorldModelTest.dir/test.cpp.s
 .PHONY : test.cpp.s
 
+zero_copy_test.o: zero_copy_test.cpp.o
+.PHONY : zero_copy_test.o
+
+# target to build an object file
+zero_copy_test.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/zero_copy_test.cpp.o
+.PHONY : zero_copy_test.cpp.o
+
+zero_copy_test.i: zero_copy_test.cpp.i
+.PHONY : zero_copy_test.i
+
+# target to preprocess a source file
+zero_copy_test.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/zero_copy_test.cpp.i
+.PHONY : zero_copy_test.cpp.i
+
+zero_copy_test.s: zero_copy_test.cpp.s
+.PHONY : zero_copy_test.s
+
+# target to generate assembly for a file
+zero_copy_test.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ZeroCopyTest.dir/build.make CMakeFiles/ZeroCopyTest.dir/zero_copy_test.cpp.s
+.PHONY : zero_copy_test.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -200,12 +261,19 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... WorldModelInterface"
 	@echo "... WorldModelTest"
+	@echo "... ZeroCopyTest"
 	@echo "... WorldModelInterface.o"
 	@echo "... WorldModelInterface.i"
 	@echo "... WorldModelInterface.s"
+	@echo "... ZeroCopy.o"
+	@echo "... ZeroCopy.i"
+	@echo "... ZeroCopy.s"
 	@echo "... test.o"
 	@echo "... test.i"
 	@echo "... test.s"
+	@echo "... zero_copy_test.o"
+	@echo "... zero_copy_test.i"
+	@echo "... zero_copy_test.s"
 .PHONY : help
 
 

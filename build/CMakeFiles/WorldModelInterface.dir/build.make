@@ -83,17 +83,33 @@ CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspace/WorldModelInterface.cpp -o CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.s
 
+CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o: CMakeFiles/WorldModelInterface.dir/flags.make
+CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o: /workspace/ZeroCopy.cpp
+CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o: CMakeFiles/WorldModelInterface.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o -MF CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o.d -o CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o -c /workspace/ZeroCopy.cpp
+
+CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /workspace/ZeroCopy.cpp > CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.i
+
+CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /workspace/ZeroCopy.cpp -o CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.s
+
 # Object files for target WorldModelInterface
 WorldModelInterface_OBJECTS = \
-"CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o"
+"CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o" \
+"CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o"
 
 # External object files for target WorldModelInterface
 WorldModelInterface_EXTERNAL_OBJECTS =
 
 libWorldModelInterface.a: CMakeFiles/WorldModelInterface.dir/WorldModelInterface.cpp.o
+libWorldModelInterface.a: CMakeFiles/WorldModelInterface.dir/ZeroCopy.cpp.o
 libWorldModelInterface.a: CMakeFiles/WorldModelInterface.dir/build.make
 libWorldModelInterface.a: CMakeFiles/WorldModelInterface.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libWorldModelInterface.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/workspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libWorldModelInterface.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/WorldModelInterface.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/WorldModelInterface.dir/link.txt --verbose=$(VERBOSE)
 
